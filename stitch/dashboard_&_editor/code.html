@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Workspace - Writing Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#94a9ad",
+                        "accent": "#d7ceb2",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181a1a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d7ceb2;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-64 bg-accent/30 dark:bg-accent/10 border-r border-accent/20 flex flex-col h-full transition-all duration-300 shrink-0">
+<div class="p-6 flex flex-col gap-1">
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold tracking-tight">My Workspace</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-widest">Organize your thoughts</p>
+</div>
+<nav class="flex-1 px-4 py-2 space-y-1 custom-scrollbar overflow-y-auto">
+<div class="space-y-1">
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded hover:bg-accent/20 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">folder</span>
+<span>Personal</span>
+</button>
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded bg-primary/20 text-slate-900 dark:text-white transition-colors">
+<span class="material-symbols-outlined text-primary">folder</span>
+<span>Work</span>
+</button>
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded hover:bg-accent/20 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">folder</span>
+<span>Research</span>
+</button>
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded hover:bg-accent/20 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">edit_note</span>
+<span>Drafts</span>
+</button>
+</div>
+<div class="pt-6 pb-2">
+<p class="px-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest">Pinned</p>
+</div>
+<div class="space-y-1">
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded hover:bg-accent/20 transition-colors">
+<span class="material-symbols-outlined text-xs text-primary">push_pin</span>
+<span class="truncate">Project Proposal</span>
+</button>
+<button class="w-full flex items-center gap-3 px-3 py-2 text-sm font-medium rounded hover:bg-accent/20 transition-colors">
+<span class="material-symbols-outlined text-xs text-primary">push_pin</span>
+<span class="truncate">Q4 Strategy</span>
+</button>
+</div>
+</nav>
+<div class="p-4 border-t border-accent/20">
+<button class="w-full bg-primary hover:bg-primary/90 text-slate-900 font-bold py-3 rounded flex items-center justify-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-lg">add</span>
+<span class="text-sm">New Post</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full bg-white dark:bg-background-dark relative">
+<!-- Header / Toolbar -->
+<header class="h-16 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between px-8 shrink-0">
+<div class="flex items-center gap-4 text-slate-400">
+<button class="hover:text-slate-600 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="h-4 w-[1px] bg-slate-200 dark:bg-slate-700"></div>
+<nav class="flex items-center gap-2 text-xs font-medium">
+<span class="text-slate-400">Work</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-slate-900 dark:text-slate-200">Project Proposal</span>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-3 py-1.5 text-xs font-bold text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 rounded hover:bg-accent/20 transition-all">
+<span class="material-symbols-outlined text-base">visibility_off</span>
+<span>Distraction-free</span>
+</button>
+<div class="h-4 w-[1px] bg-slate-200 dark:bg-slate-700 mx-1"></div>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="bg-primary hover:bg-primary/90 text-slate-900 text-xs font-bold px-5 py-2 rounded transition-all shadow-sm">
+                        Save Changes
+                    </button>
+<div class="ml-2 w-8 h-8 rounded-full bg-accent/40 overflow-hidden border border-accent/20">
+<img class="w-full h-full object-cover" data-alt="User avatar profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBofURzviu3sFlFkhMlnwsERDJoLLHPQY43O0GElxuJfCyvNBW1sQIBa92AhpvK9861SS1tt9AGVTU-AJHLDcgcUH91O3qNpqL45NISqEYZkUddHHVUxKIPbECml6WKkGWh2WbY3EJlqSWoeD5K-qU87DYPq9KcT9-MNtEibSDm9Shauchr6UWMoDj1BddGCl1vB7HTBOjksAe6XEK1Q_YpaftzY_ZAtDzlS_wp1WRo_MpSS6T4hLuyo0ONdSfxATnhM07-esBbsJo"/>
+</div>
+</div>
+</header>
+<!-- Editor Workspace -->
+<div class="flex-1 overflow-y-auto custom-scrollbar flex justify-center py-12 px-8">
+<div class="w-full max-w-3xl flex flex-col">
+<!-- Editor Metadata -->
+<div class="mb-8">
+<input class="w-full text-4xl font-black border-none focus:ring-0 placeholder:text-slate-200 dark:placeholder:text-slate-800 bg-transparent mb-2 text-slate-900 dark:text-slate-100" placeholder="Title of your next big idea" type="text"/>
+<div class="flex items-center gap-4 text-slate-400 text-xs font-medium">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                                Last edited 2 mins ago
+                            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">bar_chart</span>
+                                450 words
+                            </span>
+</div>
+</div>
+<!-- Main Text Area -->
+<div class="flex-1">
+<textarea class="w-full h-full min-h-[500px] border-none focus:ring-0 text-lg leading-relaxed text-slate-700 dark:text-slate-300 placeholder:text-slate-300 dark:placeholder:text-slate-800 bg-transparent resize-none p-0" placeholder="Start typing your thoughts..."></textarea>
+</div>
+<!-- Image / Attachment Example (Inline Placeholder) -->
+<div class="my-6 group relative rounded-xl overflow-hidden bg-background-light dark:bg-accent/5 border border-dashed border-accent/40 p-4 transition-all hover:border-primary/50">
+<div class="aspect-video bg-accent/10 rounded overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover opacity-60" data-alt="Mood board inspiration placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArl_MJwHDuuyAJywzw6qB5QfMXZWhSbrlBk9vL6vnmTFKcgflze_4QwharWZI76EElsAGIO_MhrYGteXnLjbNSSWni3SqdDbdjXHYHcVkijOgnRNwYYHm6A8gAhWWAUg88D--NgefBfTIovqEdp6koKfg59kDPDWEnrMK1oah0xruX43-tSe8Zw0-O1Aikr4CeNIDh53Zs0SyxCujj7KS368kiZr1sXDetQpV4pE72VhA_3gEjFoGgBwTbVJFlomCgi8dvERuJxDo"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-white/40 dark:bg-black/40 backdrop-blur-sm">
+<button class="bg-white dark:bg-slate-800 p-3 rounded-full shadow-xl text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+<p class="text-center text-[10px] text-slate-400 mt-3 uppercase tracking-tighter">Inspiration_Mood_Board_v1.jpg • 2.4 MB</p>
+</div>
+</div>
+</div>
+<!-- Floating Formatting & Attachment Bar -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-1 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl rounded-full px-4 py-2 z-10 transition-all hover:scale-[1.02]">
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Add Link">
+<span class="material-symbols-outlined">link</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Add Image">
+<span class="material-symbols-outlined">image</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Attach File">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<div class="w-[1px] h-6 bg-slate-200 dark:bg-slate-700 mx-1"></div>
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Bullet List">
+<span class="material-symbols-outlined">format_list_bulleted</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Heading">
+<span class="material-symbols-outlined">format_size</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-primary hover:bg-primary/10 rounded-full transition-all" title="Quote">
+<span class="material-symbols-outlined">format_quote</span>
+</button>
+<div class="w-[1px] h-6 bg-slate-200 dark:bg-slate-700 mx-1"></div>
+<button class="ml-1 bg-primary text-slate-900 font-bold px-4 py-1.5 rounded-full text-xs transition-all shadow-sm hover:brightness-95">
+                    Publish
+                </button>
+</div>
+</main>
+<!-- Right Side Panel (Optional/Contextual) -->
+<aside class="hidden lg:flex w-72 border-l border-slate-100 dark:border-slate-800 bg-background-light dark:bg-background-dark flex-col overflow-y-auto custom-scrollbar transition-all shrink-0">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800">
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Metadata &amp; Tags</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-accent/40 dark:bg-accent/20 text-slate-700 dark:text-slate-300 text-[10px] px-2 py-1 rounded font-bold">#PROPOSAL</span>
+<span class="bg-accent/40 dark:bg-accent/20 text-slate-700 dark:text-slate-300 text-[10px] px-2 py-1 rounded font-bold">#DESIGN</span>
+<button class="border border-dashed border-accent/60 text-slate-400 text-[10px] px-2 py-1 rounded font-bold hover:border-primary transition-colors">+ ADD</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Recent Assets</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3 group">
+<div class="w-10 h-10 rounded bg-accent/20 flex items-center justify-center shrink-0 text-accent group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold truncate">project_specs.pdf</p>
+<p class="text-[10px] text-slate-400">1.2 MB • Oct 12</p>
+</div>
+</div>
+<div class="flex items-center gap-3 group">
+<div class="w-10 h-10 rounded bg-accent/20 flex items-center justify-center shrink-0 text-accent group-hover:bg-primary/20 group-hover:text-primary transition-all">
+<span class="material-symbols-outlined">link</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold truncate">Inspiration Link</p>
+<p class="text-[10px] text-slate-400">behance.net/...</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-auto p-6 bg-accent/10 dark:bg-accent/5">
+<div class="p-4 bg-white dark:bg-slate-900 rounded border border-accent/20 shadow-sm">
+<p class="text-[10px] font-bold text-primary uppercase mb-2">Editor Tip</p>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Try "Distraction-free" mode for a focused writing session.</p>
+</div>
+</div>
+</aside>
+</div>
+</body></html>

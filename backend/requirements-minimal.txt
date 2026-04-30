@@ -1,0 +1,19 @@
+# 서버만 먼저 띄우기 위한 최소 의존성 (의존성 충돌 시 사용)
+# 설치: pip install -r backend/requirements-minimal.txt
+# 이후 정상 동작하면: pip install -r backend/requirements.txt 로 나머지 시도
+
+fastapi>=0.100
+uvicorn[standard]>=0.20
+python-multipart>=0.0.6
+pydantic-settings>=2.0
+
+sqlalchemy>=2.0
+chromadb>=0.4,<0.6
+anthropic>=0.34
+openai>=1.0
+llama-index>=0.10
+llama-index-embeddings-openai>=0.2
+llama-index-vector-stores-chroma>=0.3
+
+python-dotenv>=1.0
+aiofiles>=23.0

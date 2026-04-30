@@ -1,0 +1,764 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-02-22T09:58:51.551Z",
+  "activeFeatures": [
+    "rag-knowledge-hub",
+    "core",
+    "db",
+    "backend",
+    "pipeline",
+    "connectors",
+    "frontend",
+    "layout",
+    "ui",
+    "document",
+    "chat",
+    "hub",
+    "explore",
+    "contexts",
+    "login",
+    "connector",
+    "board",
+    "[id]"
+  ],
+  "primaryFeature": "rag-knowledge-hub",
+  "features": {
+    "rag-knowledge-hub": {
+      "phase": "check",
+      "startedAt": "2026-02-20T05:00:00.000Z",
+      "matchRate": 90,
+      "iterationCount": 0,
+      "planPath": "docs/01-plan/features/rag-knowledge-hub.plan.md",
+      "designPath": "docs/02-design/features/rag-knowledge-hub.design.md",
+      "analysisPath": "docs/03-analysis/features/rag-knowledge-hub.analysis.md",
+      "reportPath": null,
+      "implementedPhases": [
+        "phase1-backend",
+        "phase2-pipeline",
+        "phase3-frontend"
+      ]
+    },
+    "core": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:09:22.033Z",
+        "lastUpdated": "2026-02-20T05:09:37.624Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\backend\\core\\prompts.py"
+    },
+    "db": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:09:43.358Z",
+        "lastUpdated": "2026-02-20T05:09:50.033Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\backend\\db\\chroma.py"
+    },
+    "backend": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:10:02.120Z",
+        "lastUpdated": "2026-02-22T09:57:09.724Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/backend/routers/connectors.py"
+    },
+    "pipeline": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:10:47.292Z",
+        "lastUpdated": "2026-02-20T05:11:55.680Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\backend\\services\\pipeline\\__init__.py"
+    },
+    "connectors": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:13:26.596Z",
+        "lastUpdated": "2026-02-22T09:56:27.837Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/backend/services/connectors/outlook_connector.py"
+    },
+    "frontend": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:15:02.426Z",
+        "lastUpdated": "2026-02-22T09:57:35.766Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/lib/api.ts"
+    },
+    "layout": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:15:58.383Z",
+        "lastUpdated": "2026-02-22T01:32:06.982Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/components/layout/Navbar.tsx"
+    },
+    "ui": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:16:08.196Z",
+        "lastUpdated": "2026-02-20T05:16:08.196Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\frontend\\components\\ui\\Badge.tsx"
+    },
+    "document": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:16:29.096Z",
+        "lastUpdated": "2026-02-20T05:16:53.794Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\frontend\\components\\document\\FileUploader.tsx"
+    },
+    "chat": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:17:17.842Z",
+        "lastUpdated": "2026-02-20T06:56:32.935Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\frontend\\components\\chat\\ChatWindow.tsx"
+    },
+    "hub": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:18:25.786Z",
+        "lastUpdated": "2026-02-22T09:58:51.551Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/app/hub/page.tsx"
+    },
+    "explore": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T05:19:02.207Z",
+        "lastUpdated": "2026-02-20T05:19:02.207Z"
+      },
+      "lastFile": "c:\\metanet\\app\\SI\\preAi\\frontend\\app\\explore\\page.tsx"
+    },
+    "contexts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-22T01:26:10.903Z",
+        "lastUpdated": "2026-02-22T01:26:10.903Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/contexts/AuthContext.tsx"
+    },
+    "login": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-22T01:26:15.744Z",
+        "lastUpdated": "2026-02-22T01:26:29.347Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/app/login/page.tsx"
+    },
+    "connector": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-22T01:29:38.907Z",
+        "lastUpdated": "2026-02-22T09:58:32.024Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/components/connector/OutlookPanel.tsx"
+    },
+    "board": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-22T01:30:51.248Z",
+        "lastUpdated": "2026-02-22T09:50:10.682Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/app/board/page.tsx"
+    },
+    "[id]": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-22T01:31:54.955Z",
+        "lastUpdated": "2026-02-22T09:50:37.786Z"
+      },
+      "lastFile": "/Users/parkjh/Desktop/WEB_SOURCE/rag/frontend/app/board/[id]/page.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 2,
+    "level": "Dynamic",
+    "phaseHistory": [
+      {
+        "phase": 1,
+        "enteredAt": "2026-02-20T05:00:00.000Z",
+        "feature": "rag-knowledge-hub"
+      },
+      {
+        "phase": 2,
+        "enteredAt": "2026-02-20T05:30:00.000Z",
+        "feature": "rag-knowledge-hub"
+      }
+    ]
+  },
+  "session": {
+    "startedAt": "2026-02-20T04:00:52.900Z",
+    "onboardingCompleted": true,
+    "lastActivity": "2026-02-22T09:58:51.551Z"
+  },
+  "history": [
+    {
+      "event": "plan_created",
+      "feature": "rag-knowledge-hub",
+      "timestamp": "2026-02-20T05:00:00.000Z"
+    },
+    {
+      "event": "design_created",
+      "feature": "rag-knowledge-hub",
+      "timestamp": "2026-02-20T05:30:00.000Z"
+    },
+    {
+      "timestamp": "2026-02-20T05:09:22.033Z",
+      "feature": "core",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:09:37.624Z",
+      "feature": "core",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:09:43.358Z",
+      "feature": "db",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:09:50.033Z",
+      "feature": "db",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:10:02.120Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:10:13.488Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:10:47.292Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:11:02.333Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:11:18.633Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:11:29.348Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:11:42.898Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:11:55.680Z",
+      "feature": "pipeline",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:12:33.378Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:12:55.327Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:13:02.635Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:13:10.725Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:13:26.596Z",
+      "feature": "connectors",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:13:39.819Z",
+      "feature": "connectors",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:14:03.329Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:14:11.166Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:15:02.426Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:15:16.582Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:15:30.519Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:15:47.362Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:15:58.383Z",
+      "feature": "layout",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:16:08.196Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:16:29.096Z",
+      "feature": "document",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:16:53.794Z",
+      "feature": "document",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:17:17.842Z",
+      "feature": "chat",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:17:58.580Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:18:25.786Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:18:37.716Z",
+      "feature": "chat",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T05:19:02.207Z",
+      "feature": "explore",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T06:56:32.935Z",
+      "feature": "chat",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T06:59:20.713Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:04.136Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:10.903Z",
+      "feature": "contexts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:15.744Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:20.246Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:23.626Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:29.347Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:49.233Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:26:54.710Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:27:14.533Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:27:37.395Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:27:52.120Z",
+      "feature": "connectors",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:28:00.956Z",
+      "feature": "connectors",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:28:09.119Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:28:15.211Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:28:29.563Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:28:56.159Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:29:38.907Z",
+      "feature": "connector",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:30:07.145Z",
+      "feature": "connector",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:30:14.765Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:30:26.359Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:30:51.248Z",
+      "feature": "board",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:31:27.003Z",
+      "feature": "board",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:31:54.955Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T01:32:06.982Z",
+      "feature": "layout",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:49:54.603Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:02.128Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:10.682Z",
+      "feature": "board",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:17.535Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:20.833Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:26.453Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:33.424Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:50:37.786Z",
+      "feature": "[id]",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:56:27.837Z",
+      "feature": "connectors",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:56:45.487Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:57:09.724Z",
+      "feature": "backend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:57:20.773Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:57:25.165Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:57:28.829Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:57:35.766Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:58:32.024Z",
+      "feature": "connector",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:58:41.380Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:58:46.783Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-22T09:58:51.551Z",
+      "feature": "hub",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StrucWrite | Public Board</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#94a9ad",
+                        "accent": "#d7ceb2",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181a1a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-slate-900 dark:text-slate-100">
+<div class="size-6 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight">StrucWrite</h2>
+</div>
+</div>
+<div class="hidden md:flex flex-1 justify-center max-w-xl px-4">
+<label class="flex flex-col w-full h-10">
+<div class="flex w-full flex-1 items-stretch rounded border border-primary/30 bg-white dark:bg-slate-800 h-full overflow-hidden">
+<div class="text-primary flex items-center justify-center pl-3">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none focus:ring-0 bg-transparent text-sm font-normal px-3" placeholder="Search research, thoughts, or notes..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">Explore</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">Research</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">My Library</a>
+</nav>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded h-9 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span>Write New</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-9 border border-primary/20" data-alt="Professional user profile headshot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8UOdY3WAVYTK0r0gDbebc1KXKWIeGGBJOvE1RlDxUllYEVp3I6gxUiDNhIrV69hca_5GXQgZKrptSMZcgZISM35OYXKpJ8Wf7d5vGqNQYfo6uswPQtlxfzA6b4Zq6tTfUrC4g4ETYtPmgPbsIPp-W_cypN8_EPax2D_7GRUvueSXTkPYulj_8vGIZ44Kd-DbE45sBwa8cTUT2RIiOkWjpw47uEULGc_I21QwRd5jsMMHJuIVtcuPrcbzmxx9VIKgspxjnzgDqvdQ");'></div>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center py-8">
+<div class="w-full max-w-[1200px] px-4 sm:px-10">
+<!-- Hero Section / Title -->
+<div class="mb-8">
+<h1 class="text-3xl font-bold text-slate-900 dark:text-slate-50 mb-2">Public Board</h1>
+<p class="text-slate-600 dark:text-slate-400">Discover and explore structured knowledge from the community.</p>
+</div>
+<!-- Category Filters -->
+<div class="flex items-center justify-between mb-8 overflow-x-auto border-b border-primary/10 pb-4">
+<div class="flex gap-2">
+<button class="flex h-9 shrink-0 items-center justify-center rounded bg-primary px-4 text-white text-sm font-medium">
+                                Latest
+                            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded bg-accent/20 dark:bg-accent/10 px-4 text-slate-700 dark:text-slate-300 hover:bg-accent/30 text-sm font-medium transition-colors">
+                                Popular
+                            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded bg-accent/20 dark:bg-accent/10 px-4 text-slate-700 dark:text-slate-300 hover:bg-accent/30 text-sm font-medium transition-colors">
+                                Research
+                            </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded bg-accent/20 dark:bg-accent/10 px-4 text-slate-700 dark:text-slate-300 hover:bg-accent/30 text-sm font-medium transition-colors">
+                                Templates
+                            </button>
+</div>
+<div class="hidden sm:flex items-center gap-2 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>Sort: Relevant</span>
+</div>
+</div>
+<!-- Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-cover bg-center" data-alt="Neural network visualization background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAurUIxfrJgdtFQlDfLigdICgEQ8dFn9hgX2VOdYaiYsyKc44xlPXOlz1mCitzctjjGhHwJt3Vz7tRsCfvgIs60erAm4Ak7zFafjKlVbCJQ_QJWasvXJ-OinH8EITQ_CuUitFx4XRNfGNVPtok0jZxSms5h8943SHbq1RRYiaQMGTr4BUYxZtnx-YjQbAtsLwa3XgEHwSnrJWLYaKTmGm1CVFodUaUaCzvfd7Pyck2LamIisOSMRmRO_gIaetDfas5BTbOEPVgzsWs");'></div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-accent/30 text-slate-700 rounded-sm">AI Ethics</span>
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded-sm">Research</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">The Future of AI Ethics in Decentralized Systems</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By Dr. Aris Thorne • 2 days ago</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    Exploring the moral implications of autonomous systems in modern society, specifically focusing on how governance models shift in decentralized protocols...
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>1.2k</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>24</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">Read Full Paper</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-cover bg-center" data-alt="Clean laboratory environment" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLCKYueRfUq7mzP5wA5VbOvbWs3Y5hdM0iWNQiEn_TvUY55Z5C3sWr-3Roxl1Y5yTLwzCSpCj7kZygDeMZiLepNfrA9Imfe-C_uQ5IEP_XnXhlUN_ufYDfsQwz29rji8Dum8v_a2AwRnF3zA4ULl8sDbN-jiqA4eJaq8eY_aFGCCV8LGb1O32uRHe35aPK8KX2CG3lDXXRbkj_O4XeYkgU5LIyjaXGi5KDWznC4lVswHQ365TQvlU-7txWHo4DYbW2yOUuR4eBu5w");'></div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-accent/30 text-slate-700 rounded-sm">Biotech</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">CRISPR and Genetic Scaffolding</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By Sarah Chen • 5 days ago</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    A comprehensive breakdown of layered architecture in deep learning applied to gene editing. Analyzing the structural integrity of synthetic sequences...
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>850</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>12</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">Open Notes</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-cover bg-center" data-alt="Modern architectural lines" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCnYl4OMLDPZ2fykHL0kADbiV0QnWuF5eqLhR5ArPkqX_PbnPCccaG8rZ19grFCgw-qe3v2w4O7tj9AkXGOeSdA8Fvx0CbSXe-UHslN-8KfW0IHEjlaFEfJUOy6tt3h4SeR9OfyWmsluH54edBEHiZbmqNBv4hbRxkRVR5HwUB2AvSPk1f8Pi2anYiDYAHv3rpRuDkMlXaGwmkEFbZUk_VnfxKGB0XWQi6n7bCwpInadfGQQB5YW9juKVLnkhzITgUYFqlMJynuWhw");'></div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-accent/30 text-slate-700 rounded-sm">Architecture</span>
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded-sm">Sustainability</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">Modern Sustainable Structures</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By Marcus V. • 1 week ago</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    Carbon-neutral materials are no longer just an option. This structured reflection analyzes how cross-laminated timber maintains integrity in skyscrapers...
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>3.4k</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>56</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">View Case Study</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-cover bg-center" data-alt="Open book and digital tablet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTbcPJ83nA4A_oh2DdM8p2yinIKltOlsKDieMNjY4Poq2sbVGygfFAa6wZY9b6ebh13tyn_m0Cv4wgvz3ePxjKWyaBqCJ6hAuogs6Odws14BdW8kXm_XCHigbGfLgG1KEqzf6V9plp9bKVwdjwLTgI1p4IIBZQSnOJcqp5NSVMTQj8vNS1ys6d8QsWTf3iZT_46PFTARyR6ek3JcWvXzx_oefH11o9Np2u8jVfkFpTFfXeea3qPo58zRpmBCyuZS37xnEFwqaPpUE");'></div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-accent/30 text-slate-700 rounded-sm">Philosophy</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">Digital Identity &amp; Existentialism</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By Elena Ross • Oct 12, 2023</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    Structured reflections on how we project ourselves into digital spaces. Is the avatar an extension of the soul or a prison of curated persona?
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>2.1k</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>43</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">Read Reflections</button>
+</div>
+</div>
+</div>
+<!-- Card 5 (Template) -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 overflow-hidden relative">
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="z-10 bg-white dark:bg-slate-700 p-4 rounded shadow-lg rotate-3 w-3/4 border border-slate-200 dark:border-slate-600">
+<div class="h-2 w-1/2 bg-slate-200 dark:bg-slate-500 mb-2"></div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-600 mb-1"></div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-600 mb-1"></div>
+<div class="h-1 w-2/3 bg-slate-100 dark:bg-slate-600 mb-4"></div>
+<div class="h-4 w-1/3 bg-primary/20 rounded"></div>
+</div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-primary/20 text-primary rounded-sm">Template</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">Lit Review Structurer</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By StrucWrite Official</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    A professional template for organizing academic literature reviews. Includes automated citation slots and thematic breakdown headers.
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">download</span>
+<span>15k</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">Use Template</button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col bg-white dark:bg-slate-900 border border-primary/10 rounded overflow-hidden hover:border-primary/40 transition-all hover:shadow-sm">
+<div class="w-full aspect-video bg-cover bg-center" data-alt="Abstract quantum particle wave" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbtlYJA8A-LPhxWuRutvFI0eibMU83JqzlOR8h4c_3m59mTPiEKFrpQkVzZM4FobZPVCl8yaAGUNM3AK5pOviRwlZ3hH0unQTJxaNLU1KHLwPlZo_7Mm1Z5GnVTQ1dGqj73DduWXEKRpoy_nzwhsXN0xCI_hbgXcw2Mt6ag_xnGO9if8PbQsQZy-MyFsxHZuxRv8JmC4NlnxXLdECqurEpkI7o90nG33aa6nGD2XCIOTi9LJcDYLZdS1La22AWmoehH6jtP6WrFis");'></div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-accent/30 text-slate-700 rounded-sm">Quantum Physics</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-lg cursor-pointer hover:text-primary transition-colors">bookmark</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-1 leading-snug group-hover:text-primary transition-colors">Quantum Entanglement Basics</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By Julian Day • 3 weeks ago</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-3 mb-6 flex-1">
+                                    Foundational concepts of qubits and entanglement simplified through structured visual metaphors. Perfect for introductory research units.
+                                </p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 text-slate-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>4.2k</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>89</span>
+</div>
+</div>
+<button class="text-primary text-sm font-bold hover:underline">Explore Concept</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="mt-12 mb-20 flex justify-center">
+<button class="flex items-center gap-2 px-8 py-3 rounded border border-primary/50 text-primary font-bold hover:bg-primary/10 transition-colors">
+<span>Load More Discoveries</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Mini Footer Stats -->
+<footer class="bg-accent/10 dark:bg-slate-900/50 border-t border-primary/10 py-6">
+<div class="max-w-[1200px] mx-auto px-4 sm:px-10 flex flex-wrap justify-center sm:justify-between gap-6 items-center">
+<div class="flex gap-8">
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-slate-900 dark:text-white">12k+</span>
+<span class="text-xs text-slate-500 uppercase tracking-widest">Contributions</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-slate-900 dark:text-white">850</span>
+<span class="text-xs text-slate-500 uppercase tracking-widest">Daily Active Readers</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-slate-900 dark:text-white">45</span>
+<span class="text-xs text-slate-500 uppercase tracking-widest">Active Research Hubs</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</button>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

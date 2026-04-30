@@ -1,0 +1,21 @@
+# 가상환경
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.db
+.env
+
+# Next / Frontend
+.next/
+node_modules/
+
+# 업로드/DB (로컬)
+uploads/
+chroma_db/
+*.db

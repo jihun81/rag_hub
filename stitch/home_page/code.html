@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StrucWrite | Organize, Compose, Elevate</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#93a8ac",
+                        "secondary": "#d7ceb2",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#181a1a",
+                        "neutral-text": "#333333",
+                        "neutral-border": "#E0E0E0",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+<!-- Minimalist Navbar -->
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-neutral-border dark:border-white/10">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">architecture</span>
+<span class="font-bold text-xl tracking-tight text-black dark:text-white uppercase">StrucWrite</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Product</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Features</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Community</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Pricing</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-sm font-medium px-4 py-2 hover:bg-neutral-border/50 dark:hover:bg-white/5 rounded transition-colors">Log In</button>
+<button class="bg-primary hover:brightness-95 text-white text-sm font-bold px-5 py-2 rounded shadow-sm transition-all">
+                    Get Started
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative overflow-hidden pt-16 pb-24 md:pt-32 md:pb-40">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-secondary/10 -skew-x-12 translate-x-1/4"></div>
+</div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 text-center lg:text-left">
+<h1 class="text-5xl md:text-7xl font-black text-black dark:text-white leading-[1.1] tracking-tight mb-6">
+                        Organize your thoughts, <span class="text-primary">elevate</span> your writing.
+                    </h1>
+<p class="text-lg md:text-xl text-neutral-text dark:text-slate-300 mb-10 max-w-2xl leading-relaxed">
+                        A minimalist workspace to capture varied information sources, write distraction-free, and structure your best work with logical flow.
+                    </p>
+<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+<button class="bg-primary hover:brightness-90 text-white font-bold px-8 py-4 rounded text-lg transition-all w-full sm:w-auto">
+                            Start Writing Free
+                        </button>
+<button class="bg-secondary/20 hover:bg-secondary/30 text-slate-800 dark:text-slate-200 font-bold px-8 py-4 rounded text-lg transition-all w-full sm:w-auto">
+                            Watch Demo
+                        </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-2xl">
+<div class="aspect-video bg-white dark:bg-neutral-800 rounded-lg shadow-2xl border border-neutral-border dark:border-white/10 p-2 overflow-hidden relative group">
+<div class="w-full h-full bg-background-light dark:bg-background-dark rounded overflow-hidden">
+<img class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist writing interface with sidebar and clean workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoWUUlxpDQXQuDt-gj3v_VkaePZulc7b6S5WX0a5JaKnu8ris5Hb0WAswCyT4N0msLaplsYTpUWfYlgZz51dUW79OURjpPaq3lsDxFQvkVlyI-d8iuG6IWurgVdthwL2JsLh959bpkYgLDkgzE9F35ZkTKEIgDWauYrcysR9HjQD01uC8WIW1D54WHp7UaIRJTUehE3us3vqZYn4pFj35q9_Ey_wAyrCN6CaeaP5dJYRoORHGky_LjHeoIEVHsVHl4KBAniUyl1ZA"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent pointer-events-none"></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Features Section -->
+<section class="py-24 bg-white dark:bg-background-dark/50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-3xl md:text-4xl font-bold text-black dark:text-white mb-4">Tools for Deep Focus</h2>
+<div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+<p class="text-neutral-text dark:text-slate-400 max-w-2xl mx-auto">
+                    Everything you need to capture information and transform it into meaningful content without the clutter.
+                </p>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<!-- Feature 1 -->
+<div class="group">
+<div class="w-14 h-14 bg-secondary/10 rounded flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-300">attach_file</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Gather</h3>
+<p class="text-neutral-text dark:text-slate-400 leading-relaxed">
+                        Attach PDFs, web links, and images directly into your workspace. Keep your research side-by-side with your draft.
+                    </p>
+</div>
+<!-- Feature 2 -->
+<div class="group">
+<div class="w-14 h-14 bg-secondary/10 rounded flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-300">edit_note</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Compose</h3>
+<p class="text-neutral-text dark:text-slate-400 leading-relaxed">
+                        A clean, markdown-supported editor designed for flow. No distractions, just your words and your ideas.
+                    </p>
+</div>
+<!-- Feature 3 -->
+<div class="group">
+<div class="w-14 h-14 bg-secondary/10 rounded flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-colors duration-300">dashboard_customize</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Structure</h3>
+<p class="text-neutral-text dark:text-slate-400 leading-relaxed">
+                        Drag-and-drop boards to organize your research and drafts logically. Visualize the path from research to final piece.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Community Boards Section -->
+<section class="py-24 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="text-3xl font-bold text-black dark:text-white mb-4">Public Boards &amp; Research</h2>
+<p class="text-neutral-text dark:text-slate-400">Learn from how others organize their world-changing ideas.</p>
+</div>
+<div class="flex gap-4">
+<button class="text-sm font-bold border-b-2 border-primary text-primary pb-1">Latest Posts</button>
+<button class="text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-600 pb-1 transition-colors">Templates</button>
+<button class="text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-600 pb-1 transition-colors">Popular</button>
+</div>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Post Card 1 -->
+<div class="bg-white dark:bg-neutral-800 p-6 rounded border border-neutral-border dark:border-white/5 hover:shadow-lg transition-all group">
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-secondary/30"></div>
+<span class="text-xs font-medium text-slate-500">Alex Chen</span>
+<span class="text-[10px] text-slate-400">• 2 days ago</span>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors">Structure of Modern Philosophy Notes</h4>
+<p class="text-sm text-neutral-text dark:text-slate-400 mb-6 line-clamp-3">
+                        A systematic breakdown of 20th-century existentialism, connecting original texts with modern interpretations...
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Philosophy</span>
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Research</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">bookmark</span>
+</div>
+</div>
+<!-- Post Card 2 -->
+<div class="bg-white dark:bg-neutral-800 p-6 rounded border border-neutral-border dark:border-white/5 hover:shadow-lg transition-all group">
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-primary/30"></div>
+<span class="text-xs font-medium text-slate-500">Sarah Miller</span>
+<span class="text-[10px] text-slate-400">• 5 days ago</span>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors">UX Research Template: Case Studies</h4>
+<p class="text-sm text-neutral-text dark:text-slate-400 mb-6 line-clamp-3">
+                        My go-to board for organizing stakeholder interviews, user testing results, and feature prioritization...
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Design</span>
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Templates</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">bookmark</span>
+</div>
+</div>
+<!-- Post Card 3 -->
+<div class="bg-white dark:bg-neutral-800 p-6 rounded border border-neutral-border dark:border-white/5 hover:shadow-lg transition-all group">
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-secondary/50"></div>
+<span class="text-xs font-medium text-slate-500">Jordan Blake</span>
+<span class="text-[10px] text-slate-400">• 1 week ago</span>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors">Sustainable Architecture Masterlist</h4>
+<p class="text-sm text-neutral-text dark:text-slate-400 mb-6 line-clamp-3">
+                        Curated collection of eco-friendly materials, local building codes, and innovative structural designs from 2024...
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Architecture</span>
+<span class="bg-background-light dark:bg-white/5 px-2 py-1 text-[10px] font-bold rounded text-slate-500 uppercase">Resource</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">bookmark</span>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="px-8 py-3 border-2 border-neutral-border dark:border-white/10 hover:border-primary text-sm font-bold rounded transition-colors uppercase tracking-widest">
+                    Explore All Public Boards
+                </button>
+</div>
+</div>
+</section>
+<!-- Bottom CTA -->
+<section class="py-24">
+<div class="max-w-5xl mx-auto px-6">
+<div class="bg-secondary/20 dark:bg-neutral-800/50 p-12 md:p-20 rounded-xl text-center border border-secondary/30">
+<h2 class="text-4xl font-black text-black dark:text-white mb-6">Ready to find your flow?</h2>
+<p class="text-lg text-neutral-text dark:text-slate-300 mb-10 max-w-xl mx-auto">
+                    Join thousands of writers, researchers, and creators who have found a better way to think and write.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary hover:brightness-90 text-white font-bold px-10 py-4 rounded transition-all">
+                        Get Started for Free
+                    </button>
+<button class="bg-white dark:bg-background-dark border border-neutral-border dark:border-white/10 hover:bg-neutral-50 dark:hover:bg-white/5 text-black dark:text-white font-bold px-10 py-4 rounded transition-all">
+                        Talk to Sales
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Simple Footer -->
+<footer class="bg-white dark:bg-background-dark py-12 border-t border-neutral-border dark:border-white/10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">architecture</span>
+<span class="font-bold text-lg tracking-tight text-black dark:text-white uppercase">StrucWrite</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-xs font-bold text-slate-400 hover:text-primary uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-xs font-bold text-slate-400 hover:text-primary uppercase tracking-widest" href="#">Terms of Service</a>
+<a class="text-xs font-bold text-slate-400 hover:text-primary uppercase tracking-widest" href="#">Twitter</a>
+<a class="text-xs font-bold text-slate-400 hover:text-primary uppercase tracking-widest" href="#">LinkedIn</a>
+<a class="text-xs font-bold text-slate-400 hover:text-primary uppercase tracking-widest" href="#">Help Center</a>
+</div>
+<p class="text-xs text-slate-400 font-medium">
+                    © 2024 StrucWrite. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

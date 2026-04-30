@@ -1,0 +1,46 @@
+# Python 3.11 또는 3.12 권장. 3.13 사용 시 numpy는 2.x wheel 사용.
+# 가상환경: py -3.12 -m venv .venv  또는  py -3.13 -m venv .venv
+
+# NumPy: Python 3.11에서는 1.26.4를 사용하는 것이 llama-index 0.11과 호환됩니다.
+numpy>=1.26.4,<2.0.0
+
+# ─── FastAPI 핵심 ─────────────────────────────────
+fastapi>=0.115,<0.116
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic-settings>=2.4
+
+# ─── 데이터베이스 ───────────────────────────────────
+sqlalchemy>=2.0,<2.1
+
+# ─── 벡터 DB ────────────────────────────────────────
+chromadb>=1.0
+
+# ─── AI / RAG ───────────────────────────────────────
+anthropic>=0.34
+openai>=1.51
+llama-index>=0.11,<0.12
+llama-index-embeddings-openai>=0.2
+llama-index-vector-stores-chroma>=0.3
+
+# ─── 파일 파싱 ──────────────────────────────────────
+# 0.15.13은 일부 Python/플랫폼에서 배포가 없을 수 있음 → 호환 가능 버전 사용
+unstructured[all-docs]>=0.15.0,<0.21
+# pandas: 2.2.2는 Python 3.13 Windows wheel 없음 → 2.2.3+ 사용해 wheel만 설치
+pandas>=2.2.3,<3
+openpyxl>=3.0,<4
+tabulate>=0.9.0
+
+# ─── 플랫폼 커넥터 ──────────────────────────────────
+notion-client>=2.2
+google-api-python-client>=2.100
+google-auth>=2.35
+google-auth-oauthlib>=1.2
+
+# ─── 인증 (JWT / 비밀번호) ───────────────────────────
+python-jose[cryptography]>=3.3
+bcrypt>=4.0.1
+
+# ─── 유틸리티 ───────────────────────────────────────
+python-dotenv>=1.0
+aiofiles>=24.0
